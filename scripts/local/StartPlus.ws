@@ -549,6 +549,24 @@ function TryStartPlus(): bool {
 }
 
 /*
+@addMethod(W3PlayerWitcher) timer function DelayedStartPlus(td: float, id: int) {
+	TryStartPlus();
+    RemoveTimer('DelayedStartPlus');
+}
+
+
+@wrapMethod(W3PlayerWitcher) function OnSpawned(spawnData : SEntitySpawnData) {
+	var retVal: bool;
+
+	retVal = wrappedMethod(spawnData);
+	
+    if (FactsQuerySum("GotTheShit") <= 0) {      
+		AddTimer('DelayedStartPlus', 0.1f);
+	}
+
+	return retVal;
+}
+
 @wrapMethod(CR4CommonMenu) function OnMenuClose() {
 	var retVal: bool;
 	retVal = wrappedMethod();
