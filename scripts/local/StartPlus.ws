@@ -11,6 +11,8 @@
 
 	var decoctions: array<name>;
 
+	var items: array<name>;
+
 	// Level 100
     wp = GetWitcherPlayer();
 	prevLvl = wp.GetLevel();
@@ -385,30 +387,12 @@
 	AddSuperiorEquipment(wp.inv, true, 'White Honey 1', 'White Honey 2', 'White Honey 3');
 	AddSuperiorEquipment(wp.inv, true, 'White Raffards Decoction 1', 'White Raffards Decoction 2', 'White Raffards Decoction 3');
 
-	if( !wp.inv.HasItem('Killer Whale 1') ) {
-		wp.inv.AddAnItem('Killer Whale 1', 1, true, true);
-	} else {
-		LogChannel('StartPlus', "Already has Killer Whale 1");
-	}
+	items.PushBack('Killer Whale 1');
+	items.PushBack('Aerondight');
+	items.PushBack('NGP Knights steel sword 3');
+	items.PushBack('q705_tissue_extractor');
 
-	if( !wp.inv.HasItem('Aerondight') ) {
-		wp.inv.AddAnItem('Aerondight', 1, true);
-	} else {
-		LogChannel('StartPlus', "Already has Aerondight");
-	}
-
-	if( !wp.inv.HasItem('NGP Knights steel sword 3') ) {
-		wp.inv.AddAnItem('NGP Knights steel sword 3', 1, true);
-	} else {
-		LogChannel('StartPlus', "Already has Toussaint Knight Sword");
-	}
-
-	if( !wp.inv.HasItem('q705_tissue_extractor') ) {
-		wp.inv.AddAnItem('q705_tissue_extractor', 1, true);
-	} else {
-		LogChannel('StartPlus', "Already has Mutagenator");
-	}
-
+	AddIfMissing(wp.inv, true, items, 1);
 }
 
 function GiveRecipes (witcher: W3PlayerWitcher, recipes: array<name>, debugLog: bool, out addedCount: int, out skippedCount: int, out invalidCount: int) {
