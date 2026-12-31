@@ -426,8 +426,7 @@ function GiveRecipes (witcher: W3PlayerWitcher, recipes: array<name>, debugLog: 
 	}
 }
 
-function GiveBestiary(journalManager: CWitcherJournalManager, entries: array<string>, debugLog: bool, out addedCount: int, out missingCount: int)
-{
+function GiveBestiary(journalManager: CWitcherJournalManager, entries: array<string>, debugLog: bool, out addedCount: int, out missingCount: int) {
 	var i: int;
 	var entryKey: string;
 	var resource: CJournalResource;
@@ -435,26 +434,21 @@ function GiveBestiary(journalManager: CWitcherJournalManager, entries: array<str
 	addedCount = 0;
 	missingCount = 0;
 
-	if (!journalManager)
-	{
-		if (debugLog)
-		{
-			LogChannel('StartPlus', "BESTIARY_SKIP: journalManager is null");
+	if (!journalManager) {
+		if (debugLog) {
+			LogChannel('StartPlus', "Skipped Bestiary: journalManager is null");
 		}
 		return;
 	}
 
-	for (i = 0; i < entries.Size(); i += 1)
-	{
+	for (i = 0; i < entries.Size(); i += 1) {
 		entryKey = entries[i];
 		resource = (CJournalResource)LoadResource(entryKey);
 
-		if (!resource)
-		{
+		if (!resource) {
 			missingCount += 1;
-			if (debugLog)
-			{
-				LogChannel('StartPlus', "MISSING_BESTIARY: " + entryKey);
+			if (debugLog) {
+				LogChannel('StartPlus', "Missing Bestiary Resource: " + entryKey);
 			}
 			continue;
 		}
@@ -468,6 +462,9 @@ function AddSuperiorEquipment(inv: CInventoryComponent, optional debugLog: bool,
 	var removedLower: bool;
 
 	if (!inv) {
+		if (debugLog) {
+			LogChannel('StartPlus', "Skipped Superior Equipment: inv is null");
+		}
 		return;
 	}
 
@@ -505,6 +502,9 @@ function AddIfMissing(inv: CInventoryComponent, debugLog: bool, items: array<nam
 	var i: int;
 
 	if (!inv) {
+		if (debugLog) {
+			LogChannel('StartPlus', "Skipped AddIfMissing: inv is null");
+		}
 		return;
 	}
 
