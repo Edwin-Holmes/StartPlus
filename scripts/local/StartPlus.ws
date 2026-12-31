@@ -6,16 +6,10 @@
 	var addedCount, skippedCount, invalidCount : int;
 
 	var manager: CWitcherJournalManager;
-
 	var bestiary: array<string>;
 	var bestiaryAdded, bestiaryMissing: int;
 
 	var decoctions: array<name>;
-	
-    // Gatekeeper   
-    //if (FactsQuerySum("GotTheShit") > 0) {
-    //    return;
-    //}
 
 	// Level 100
     wp = GetWitcherPlayer();
@@ -132,7 +126,7 @@
 	recipes.PushBack('Recipe for Relic Oil 2');
 	recipes.PushBack('Recipe for Relic Oil 3');
 
-	recipes.PushBack('Recipe for Draconide Oil 1');  // test
+	recipes.PushBack('Recipe for Draconide Oil 1');  
 	recipes.PushBack('Recipe for Draconide Oil 2');
 	recipes.PushBack('Recipe for Draconide Oil 3');
 	recipes.PushBack('Recipe for Anthropomorph Oil 1');
@@ -146,7 +140,7 @@
 	recipes.PushBack('Recipe for Devils Puffball 1');
 	recipes.PushBack('Recipe for Devils Puffball 2');
 	recipes.PushBack('Recipe for Devils Puffball 3');
-	recipes.PushBack('Recipe for Dwimeritum Bomb 1'); // Changed from Dimeritum - check success
+	recipes.PushBack('Recipe for Dwimeritum Bomb 1'); 
 	recipes.PushBack('Recipe for Dwimeritum Bomb 2');
 	recipes.PushBack('Recipe for Dwimeritum Bomb 3');
 	recipes.PushBack('Recipe for Dragons Dream 1');
@@ -210,7 +204,7 @@
 	recipes.PushBack('Recipe for White Honey 1');
 	recipes.PushBack('Recipe for White Honey 2');
 	recipes.PushBack('Recipe for White Honey 3');
-	recipes.PushBack('Recipe for White Raffards Decoction 1'); // Changed from White Raffard - check success
+	recipes.PushBack('Recipe for White Raffards Decoction 1'); 
 	recipes.PushBack('Recipe for White Raffards Decoction 2');
 	recipes.PushBack('Recipe for White Raffards Decoction 3');
 	recipes.PushBack('Recipe for Dwarven spirit 1');
@@ -415,7 +409,6 @@
 		LogChannel('StartPlus', "Already has Mutagenator");
 	}
 
-    //FactsAdd("GotTheShit");
 }
 
 function GiveRecipes (witcher: W3PlayerWitcher, recipes: array<name>, debugLog: bool, out addedCount: int, out skippedCount: int, out invalidCount: int) {
