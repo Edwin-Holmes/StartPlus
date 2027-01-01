@@ -1,4 +1,4 @@
-﻿exec function StartPlus() {
+﻿function StartPlus() {
 	var wp : W3PlayerWitcher;
 	var exp, prevLvl, currLvl : int;
 
@@ -548,7 +548,7 @@ function TryStartPlus(): bool {
 	return true;
 }
 
-/*
+
 @addMethod(W3PlayerWitcher) timer function DelayedStartPlus(td: float, id: int) {
 	TryStartPlus();
     RemoveTimer('DelayedStartPlus');
@@ -567,7 +567,7 @@ function TryStartPlus(): bool {
 	return retVal;
 }
 
-@wrapMethod(CR4CommonMenu) function OnMenuClose() {
+@wrapMethod(CR4CommonMenu) function OnClosingMenu() {
 	var retVal: bool;
 	retVal = wrappedMethod();
 
@@ -577,4 +577,3 @@ function TryStartPlus(): bool {
 
 	return retVal;
 }
-*/
