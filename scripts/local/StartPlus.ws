@@ -139,9 +139,9 @@
 	recipes.PushBack('Recipe for Devils Puffball 1');
 	recipes.PushBack('Recipe for Devils Puffball 2');
 	recipes.PushBack('Recipe for Devils Puffball 3');
-	recipes.PushBack('Recipe for Dwimeritum Bomb 1'); // recipe and item failing
-	recipes.PushBack('Recipe for Dwimeritum Bomb 2'); // recipe and item failing
-	recipes.PushBack('Recipe for Dwimeritum Bomb 3'); // recipe and item failing
+	recipes.PushBack('Recipe for Dimeritum Bomb 1'); // recipe and item failing
+	recipes.PushBack('Recipe for Dimeritum Bomb 2'); // recipe and item failing
+	recipes.PushBack('Recipe for Dimeritum Bomb 3'); // recipe and item failing
 	recipes.PushBack('Recipe for Dragons Dream 1');
 	recipes.PushBack('Recipe for Dragons Dream 2');
 	recipes.PushBack('Recipe for Dragons Dream 3');
@@ -354,7 +354,7 @@
 	// Bombs
 	AddSuperiorEquipment(wp.inv, true, 'Dancing Star 1', 'Dancing Star 2', 'Dancing Star 3');
 	AddSuperiorEquipment(wp.inv, true, 'Devils Puffball 1', 'Devils Puffball 2', 'Devils Puffball 3');
-	AddSuperiorEquipment(wp.inv, true, 'Dwimeritum Bomb 1', 'Dwimeritum Bomb 2', 'Dwimeritum Bomb 3'); // Recipe and item fail
+	AddSuperiorEquipment(wp.inv, true, 'Dimeritum Bomb 1', 'Dimeritum Bomb 2', 'Dimeritum Bomb 3'); // Recipe and item fail
 	AddSuperiorEquipment(wp.inv, true, 'Dragons Dream 1', 'Dragons Dream 2', 'Dragons Dream 3');
 	AddSuperiorEquipment(wp.inv, true, 'Grapeshot 1', 'Grapeshot 2', 'Grapeshot 3');
 	AddSuperiorEquipment(wp.inv, true, 'Samum 1', 'Samum 2', 'Samum 3');
@@ -369,7 +369,7 @@
 	AddSuperiorEquipment(wp.inv, true, 'Golden Oriole 1', 'Golden Oriole 2', 'Golden Oriole 3');
 	// Killer Whale 1 added below as only 1 tier
 	AddSuperiorEquipment(wp.inv, true, 'Maribor Forest 1', 'Maribor Forest 2', 'Maribor Forest 3');
-	AddSuperiorEquipment(wp.inv, true, 'Petris Philtre 1', 'Petris Philtre 2', 'Petris Philtre 3'); // 3 currently failing
+	AddSuperiorEquipment(wp.inv, true, 'Petri Philtre 1', 'Petri Philtre 2', 'Petri Philtre 3'); // 3 currently failing
 	AddSuperiorEquipment(wp.inv, true, 'Swallow 1', 'Swallow 2', 'Swallow 3');
 	AddSuperiorEquipment(wp.inv, true, 'Tawny Owl 1', 'Tawny Owl 2', 'Tawny Owl 3');
 	AddSuperiorEquipment(wp.inv, true, 'Thunderbolt 1', 'Thunderbolt 2', 'Thunderbolt 3');
