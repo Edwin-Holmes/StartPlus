@@ -131,9 +131,6 @@
 	recipes.PushBack('Recipe for Draconide Oil 1');  
 	recipes.PushBack('Recipe for Draconide Oil 2');
 	recipes.PushBack('Recipe for Draconide Oil 3');
-	recipes.PushBack('Recipe for Anthropomorph Oil 1');
-	recipes.PushBack('Recipe for Anthropomorph Oil 2');
-	recipes.PushBack('Recipe for Anthropomorph Oil 3');
 
     // Bombs
 	recipes.PushBack('Recipe for Dancing Star 1');
@@ -142,9 +139,9 @@
 	recipes.PushBack('Recipe for Devils Puffball 1');
 	recipes.PushBack('Recipe for Devils Puffball 2');
 	recipes.PushBack('Recipe for Devils Puffball 3');
-	recipes.PushBack('Recipe for Dwimeritum Bomb 1'); 
-	recipes.PushBack('Recipe for Dwimeritum Bomb 2');
-	recipes.PushBack('Recipe for Dwimeritum Bomb 3');
+	recipes.PushBack('Recipe for Dwimeritum Bomb 1'); // recipe and item failing
+	recipes.PushBack('Recipe for Dwimeritum Bomb 2'); // recipe and item failing
+	recipes.PushBack('Recipe for Dwimeritum Bomb 3'); // recipe and item failing
 	recipes.PushBack('Recipe for Dragons Dream 1');
 	recipes.PushBack('Recipe for Dragons Dream 2');
 	recipes.PushBack('Recipe for Dragons Dream 3');
@@ -199,9 +196,6 @@
 	recipes.PushBack('Recipe for Thunderbolt 2');
 	recipes.PushBack('Recipe for Thunderbolt 3');
 
-	recipes.PushBack('Recipe for Trial Potion 1');
-	recipes.PushBack('Recipe for Trial Potion 2');
-	recipes.PushBack('Recipe for Trial Potion 3');
 	recipes.PushBack('Recipe for White Gull 1');
 	recipes.PushBack('Recipe for White Honey 1');
 	recipes.PushBack('Recipe for White Honey 2');
@@ -211,8 +205,6 @@
 	recipes.PushBack('Recipe for White Raffards Decoction 3');
 	recipes.PushBack('Recipe for Dwarven spirit 1');
 	recipes.PushBack('Recipe for Alcohest 1');
-
-	recipes.PushBack('q305_antidote_for_venom_formula'); //?
 
 	GiveRecipes(wp, recipes, true, addedCount, skippedCount, invalidCount);
 	LogChannel('StartPlus', "StartPlus recipes -> added=" + addedCount + " skipped=" + skippedCount + " invalid=" + invalidCount);
@@ -350,7 +342,7 @@
 	AddSuperiorEquipment(wp.inv, true, 'Hanged Man Venom 1',  'Hanged Man Venom 2',  'Hanged Man Venom 3');
 	AddSuperiorEquipment(wp.inv, true, 'Hybrid Oil 1', 'Hybrid Oil 2', 'Hybrid Oil 3');
 	AddSuperiorEquipment(wp.inv, true, 'Insectoid Oil 1', 'Insectoid Oil 2', 'Insectoid Oil 3');
-	AddSuperiorEquipment(wp.inv, true, 'Magicals 1', 'Magicals 2', 'Magicals 3');
+	AddSuperiorEquipment(wp.inv, true, 'Magicals Oil 1', 'Magicals Oil 2', 'Magicals Oil 3');
 	AddSuperiorEquipment(wp.inv, true, 'Necrophage Oil 1', 'Necrophage Oil 2', 'Necrophage Oil 3');
 	AddSuperiorEquipment(wp.inv, true, 'Specter Oil 1', 'Specter Oil 2', 'Specter Oil 3');
 	AddSuperiorEquipment(wp.inv, true, 'Vampire Oil 1', 'Vampire Oil 2', 'Vampire Oil 3');
@@ -358,12 +350,11 @@
 	AddSuperiorEquipment(wp.inv, true, 'Relic Oil 1', 'Relic Oil 2', 'Relic Oil 3');
 
 	AddSuperiorEquipment(wp.inv, true, 'Draconide Oil 1', 'Draconide Oil 2', 'Draconide Oil 3');
-	AddSuperiorEquipment(wp.inv, true, 'Anthropomorph Oil 1', 'Anthropomorph Oil 2', 'Anthropomorph Oil 3');
 
 	// Bombs
 	AddSuperiorEquipment(wp.inv, true, 'Dancing Star 1', 'Dancing Star 2', 'Dancing Star 3');
 	AddSuperiorEquipment(wp.inv, true, 'Devils Puffball 1', 'Devils Puffball 2', 'Devils Puffball 3');
-	AddSuperiorEquipment(wp.inv, true, 'Dwimeritum Bomb 1', 'Dwimeritum Bomb 2', 'Dwimeritum Bomb 3');
+	AddSuperiorEquipment(wp.inv, true, 'Dwimeritum Bomb 1', 'Dwimeritum Bomb 2', 'Dwimeritum Bomb 3'); // Recipe and item fail
 	AddSuperiorEquipment(wp.inv, true, 'Dragons Dream 1', 'Dragons Dream 2', 'Dragons Dream 3');
 	AddSuperiorEquipment(wp.inv, true, 'Grapeshot 1', 'Grapeshot 2', 'Grapeshot 3');
 	AddSuperiorEquipment(wp.inv, true, 'Samum 1', 'Samum 2', 'Samum 3');
@@ -378,12 +369,11 @@
 	AddSuperiorEquipment(wp.inv, true, 'Golden Oriole 1', 'Golden Oriole 2', 'Golden Oriole 3');
 	// Killer Whale 1 added below as only 1 tier
 	AddSuperiorEquipment(wp.inv, true, 'Maribor Forest 1', 'Maribor Forest 2', 'Maribor Forest 3');
-	AddSuperiorEquipment(wp.inv, true, 'Petris Philtre 1', 'Petris Philtre 2', 'Petris Philtre 3');
+	AddSuperiorEquipment(wp.inv, true, 'Petris Philtre 1', 'Petris Philtre 2', 'Petris Philtre 3'); // 3 currently failing
 	AddSuperiorEquipment(wp.inv, true, 'Swallow 1', 'Swallow 2', 'Swallow 3');
 	AddSuperiorEquipment(wp.inv, true, 'Tawny Owl 1', 'Tawny Owl 2', 'Tawny Owl 3');
 	AddSuperiorEquipment(wp.inv, true, 'Thunderbolt 1', 'Thunderbolt 2', 'Thunderbolt 3');
 
-	AddSuperiorEquipment(wp.inv, true, 'Trial Potion 1', 'Trial Potion 2', 'Trial Potion 3');
 	AddSuperiorEquipment(wp.inv, true, 'White Honey 1', 'White Honey 2', 'White Honey 3');
 	AddSuperiorEquipment(wp.inv, true, 'White Raffards Decoction 1', 'White Raffards Decoction 2', 'White Raffards Decoction 3');
 
@@ -500,6 +490,7 @@ function AddSuperiorEquipment(inv: CInventoryComponent, optional debugLog: bool,
 
 function AddIfMissing(inv: CInventoryComponent, debugLog: bool, items: array<name>, quantity: int) {
 	var i: int;
+	var itemName: name;
 
 	if (!inv) {
 		if (debugLog) {
@@ -509,14 +500,24 @@ function AddIfMissing(inv: CInventoryComponent, debugLog: bool, items: array<nam
 	}
 
 	for (i = 0; i < items.Size(); i += 1) {
-		if (inv.HasItem(items[i])) {
+		itemName = items[i];
+
+		if (inv.HasItem(itemName)) {
 			if (debugLog) {
-				LogChannel('StartPlus', "Skipped, already has: " + NameToString(items[i]));
+				LogChannel('StartPlus', "Skipped, already has: " + NameToString(itemName));
 			}
 			continue;
 		}
 
-		inv.AddAnItem(items[i], quantity, true, true);
+		inv.AddAnItem(itemName, quantity, true, true);
+
+		if (debugLog) {
+			if (inv.HasItem(itemName)) {
+				LogChannel('StartPlus', "Added: " + NameToString(itemName));
+			} else {
+				LogChannel('StartPlus', "Failed or missing XML: " + NameToString(itemName));
+			}
+		}
 	}
 }
 
