@@ -139,9 +139,9 @@
 	recipes.PushBack('Recipe for Devils Puffball 1');
 	recipes.PushBack('Recipe for Devils Puffball 2');
 	recipes.PushBack('Recipe for Devils Puffball 3');
-	recipes.PushBack('Recipe for Dimeritum Bomb 1'); // recipe and item failing
-	recipes.PushBack('Recipe for Dimeritum Bomb 2'); // recipe and item failing
-	recipes.PushBack('Recipe for Dimeritum Bomb 3'); // recipe and item failing
+	recipes.PushBack('Recipe for Dwimeritium Bomb 1');
+	recipes.PushBack('Recipe for Dwimeritium Bomb 2');
+	recipes.PushBack('Recipe for Dwimeritium Bomb 3');
 	recipes.PushBack('Recipe for Dragons Dream 1');
 	recipes.PushBack('Recipe for Dragons Dream 2');
 	recipes.PushBack('Recipe for Dragons Dream 3');
@@ -294,11 +294,7 @@
 	bestiary.PushBack("BestiaryScolopendromorph");
 	bestiary.PushBack("BestiaryArchespore");
 	bestiary.PushBack("BestiaryProtofleder");
-
-	// Optional depot-path probes for DLC entries not in the book table (audit via log)
-	bestiary.PushBack("dlc\\ep1\\journal\\bestiary\\boar.journal");
-	bestiary.PushBack("dlc\\bob\\journal\\bestiary\\centipede.journal");
-	bestiary.PushBack("dlc\\bob\\journal\\bestiary\\shaelmaar.journal");
+	bestiary.PushBack("BestiaryBoar");
 
 	GiveBestiary(manager, bestiary, true, bestiaryAdded, bestiaryMissing);
 	LogChannel('StartPlus', "StartPlus bestiary -> added=" + bestiaryAdded + " missing=" + bestiaryMissing);
@@ -354,7 +350,7 @@
 	// Bombs
 	AddSuperiorEquipment(wp.inv, true, 'Dancing Star 1', 'Dancing Star 2', 'Dancing Star 3');
 	AddSuperiorEquipment(wp.inv, true, 'Devils Puffball 1', 'Devils Puffball 2', 'Devils Puffball 3');
-	AddSuperiorEquipment(wp.inv, true, 'Dimeritum Bomb 1', 'Dimeritum Bomb 2', 'Dimeritum Bomb 3'); // Recipe and item fail
+	AddSuperiorEquipment(wp.inv, true, 'Dwimeritium Bomb 1', 'Dwimeritium Bomb 2', 'Dwimeritium Bomb 3');
 	AddSuperiorEquipment(wp.inv, true, 'Dragons Dream 1', 'Dragons Dream 2', 'Dragons Dream 3');
 	AddSuperiorEquipment(wp.inv, true, 'Grapeshot 1', 'Grapeshot 2', 'Grapeshot 3');
 	AddSuperiorEquipment(wp.inv, true, 'Samum 1', 'Samum 2', 'Samum 3');
@@ -369,7 +365,7 @@
 	AddSuperiorEquipment(wp.inv, true, 'Golden Oriole 1', 'Golden Oriole 2', 'Golden Oriole 3');
 	// Killer Whale 1 added below as only 1 tier
 	AddSuperiorEquipment(wp.inv, true, 'Maribor Forest 1', 'Maribor Forest 2', 'Maribor Forest 3');
-	AddSuperiorEquipment(wp.inv, true, 'Petri Philtre 1', 'Petri Philtre 2', 'Petri Philtre 3'); // 3 currently failing
+	AddSuperiorEquipment(wp.inv, true, 'Petri Philtre 1', 'Petri Philtre 2', 'Petri Philtre 3');
 	AddSuperiorEquipment(wp.inv, true, 'Swallow 1', 'Swallow 2', 'Swallow 3');
 	AddSuperiorEquipment(wp.inv, true, 'Tawny Owl 1', 'Tawny Owl 2', 'Tawny Owl 3');
 	AddSuperiorEquipment(wp.inv, true, 'Thunderbolt 1', 'Thunderbolt 2', 'Thunderbolt 3');
@@ -378,8 +374,8 @@
 	AddSuperiorEquipment(wp.inv, true, 'White Raffards Decoction 1', 'White Raffards Decoction 2', 'White Raffards Decoction 3');
 
 	items.PushBack('Killer Whale 1');
-	items.PushBack('Aerondight');
-	items.PushBack('NGP Knights steel sword 3');
+	items.PushBack('Aerondight EP2');
+	items.PushBack('Toussaint steel sword 3');
 	items.PushBack('q705_tissue_extractor');
 
 	AddIfMissing(wp.inv, true, items, 1);
