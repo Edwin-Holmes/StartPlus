@@ -2,8 +2,8 @@
 	var wp: W3PlayerWitcher;
 	var pam: W3PlayerAbilityManager;
 	var usedPoints, freePoints, mutationPoints, skillPoints: int;
-	var exp, prevLvl, currLvl : int;
 	var pointsFromLvl, pointsFromOther, pointsToAdd: int;
+	var exp, prevLvl, currLvl : int;
 
 	var recipes: array<name>;
 	var addedCount, skippedCount, invalidCount : int;
@@ -41,8 +41,6 @@
 		}
 	}
 
-
-
 	if (pointsToAdd > 0) {
 		LogChannel( 'StartPlus', "SP: ngp=" + FactsQuerySum("NewGamePlus")
 	+ " lvl=" + currLvl
@@ -53,6 +51,7 @@
 	+ " total=" + skillPoints
 	+ " other=" + pointsFromOther
 	+ " add=" + pointsToAdd );
+
 		wp.AddPoints(ESkillPoint, pointsToAdd, false);
 	}
 
@@ -483,7 +482,7 @@ function GiveBestiary(journalManager: CWitcherJournalManager, entries: array<str
 	}
 }
 
-function AddSuperiorEquipment(inv: CInventoryComponent, optional debugLog: bool, t1: name, t2: name, t3: name) {
+function AddSuperiorEquipment(inv: CInventoryComponent, debugLog: bool, t1: name, t2: name, t3: name) {
 	var removedLower: bool;
 
 	if (!inv) {
@@ -564,7 +563,7 @@ function TryStartPlus(): bool {
 		return true;
 	}
 
-	if (FactsQuerySum("q001_ghouls_dead") <= 0) { 						//or q001_ghouls_start_running ?
+	if (FactsQuerySum("q001_ghouls_dead") <= 0) { 						// Is player past tutorial level?
 		LogChannel('StartPlus', "DEFER: ghoul attack fact not set yet");
 		return false;
 	}
