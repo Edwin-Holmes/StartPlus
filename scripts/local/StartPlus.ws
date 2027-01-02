@@ -1,6 +1,9 @@
 ﻿function StartPlus() {
-	var wp : W3PlayerWitcher;
+	var wp: W3PlayerWitcher;
+	var pam: W3PlayerAbilityManager;
+	var usedPoints, freePoints, mutationPoints, skillPoints: int;
 	var exp, prevLvl, currLvl : int;
+	var pointsFromLvl, pointsFromOther, pointsToAdd: int;
 
 	var recipes: array<name>;
 	var addedCount, skippedCount, invalidCount : int;
@@ -13,8 +16,38 @@
 
 	var items: array<name>;
 
+	// Capture
+	pam = ( W3PlayerAbilityManager ) GetWitcherPlayer().abilityManager;
+	wp = GetWitcherPlayer();
+	currLvl = wp.GetLevel();
+	usedPoints = wp.levelManager.GetPointsUsed(ESkillPoint);
+	freePoints = wp.levelManager.GetPointsFree(ESkillPoint);	
+	mutationPoints = pam.GetMutationsUsedSkillPoints();
+
+	skillPoints = freePoints + usedPoints + mutationPoints;
+
+	// Skill Points: 30 Places of Power + Magic Acorn (2) + Golden Egg (1)
+	pointsFromLvl = Max(0, currLvl - 1);
+	pointsFromOther = skillPoints - pointsFromLvl;
+	pointsToAdd = 33;
+	if (FactsQuerySum("NewGamePlus") <= 0) {
+		pointsToAdd -= pointsFromOther;
+	}	
+
+	if (pointsToAdd > 0) {
+		LogChannel( 'StartPlus', "SP: ngp=" + FactsQuerySum("NewGamePlus")
+	+ " lvl=" + currLvl
+	+ " lvlSP=" + pointsFromLvl
+	+ " used=" + usedPoints
+	+ " free=" + freePoints
+	+ " mut=" + mutationPoints
+	+ " total=" + skillPoints
+	+ " other=" + pointsFromOther
+	+ " add=" + pointsToAdd );
+		wp.AddPoints(ESkillPoint, pointsToAdd, false);
+	}
+
 	// Level 100
-    wp = GetWitcherPlayer();
 	prevLvl = wp.GetLevel();
 	currLvl = wp.GetLevel();
 		
@@ -29,9 +62,6 @@
 		
 		prevLvl = currLvl;
 	}
-
-	// 30 Places of Power + Magic Acorn (2) + Golden Egg (1)
-	wp.AddPoints(ESkillPoint, 33, false);
 
 	// Mutations Enabled
 	if( !wp.IsMutationSystemEnabled() ) {
