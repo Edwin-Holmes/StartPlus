@@ -30,9 +30,18 @@
 	pointsFromLvl = Max(0, currLvl - 1);
 	pointsFromOther = skillPoints - pointsFromLvl;
 	pointsToAdd = 33;
+
 	if (FactsQuerySum("NewGamePlus") <= 0) {
 		pointsToAdd -= pointsFromOther;
-	}	
+	} else {
+		if (pointsFromOther < 33) {
+			pointsToAdd -= pointsFromOther;
+		} else {
+			pointsToAdd = 0;
+		}
+	}
+
+
 
 	if (pointsToAdd > 0) {
 		LogChannel( 'StartPlus', "SP: ngp=" + FactsQuerySum("NewGamePlus")
